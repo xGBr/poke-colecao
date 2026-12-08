@@ -20,9 +20,9 @@
         1250
       ]
     ],
-    "precoRef": 1454.8,
+    "precoRef": 1502.15,
     "precoRefFonte": "TCGplayer/holofoil · ex14-2",
-    "precoRefAtualizadoEm": "2026-11-09T21:47:59.570Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex14-2"
   },
   {
@@ -46,9 +46,9 @@
         4
       ]
     ],
-    "precoRef": 187.08,
+    "precoRef": 178.79,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex15-14",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex15-14"
   },
   {
@@ -127,9 +127,9 @@
       "Normal"
     ],
     "id": 1788052833428,
-    "precoRef": 245.48,
+    "precoRef": 246.22,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex15-31",
-    "precoRefAtualizadoEm": "2026-11-16T21:28:24.417Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex15-31"
   },
   {
@@ -146,9 +146,9 @@
       "Normal"
     ],
     "id": 1788052933000,
-    "precoRef": 124.28,
+    "precoRef": 126.95,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex15-37",
-    "precoRefAtualizadoEm": "2026-12-01T00:45:17.715Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex15-37"
   },
   {
@@ -165,9 +165,9 @@
       "Normal"
     ],
     "id": 1788053011293,
-    "precoRef": 185.89,
+    "precoRef": 189.88,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex15-22",
-    "precoRefAtualizadoEm": "2026-12-01T00:45:17.715Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex15-22"
   },
   {
@@ -216,9 +216,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782679935733,
-    "precoRef": 1018.81,
+    "precoRef": 1021.88,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex11-62",
-    "precoRefAtualizadoEm": "2026-11-16T21:28:24.417Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex11-62"
   },
   {
@@ -274,9 +274,9 @@
         351.9
       ]
     ],
-    "precoRef": 373.17,
+    "precoRef": 374.3,
     "precoRefFonte": "TCGplayer/holofoil · ex15-4",
-    "precoRefAtualizadoEm": "2026-11-16T21:28:24.417Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex15-4"
   },
   {
@@ -298,9 +298,9 @@
         499.5
       ]
     ],
-    "precoRef": 1101.16,
+    "precoRef": 1137,
     "precoRefFonte": "TCGplayer/holofoil · ecard3-H17",
-    "precoRefAtualizadoEm": "2026-11-09T21:47:59.570Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ecard3-H17"
   },
   {
@@ -339,9 +339,9 @@
         300
       ]
     ],
-    "precoRef": 743.56,
+    "precoRef": 710.63,
     "precoRefFonte": "TCGplayer/holofoil · ex15-94",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex15-94"
   },
   {
@@ -356,9 +356,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782681091581,
-    "precoRef": 132,
+    "precoRef": 126.15,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex15-48",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex15-48"
   },
   {
@@ -373,9 +373,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782681243360,
-    "precoRef": 178.4,
+    "precoRef": 170.49,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex14-16",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex14-16"
   },
   {
@@ -397,9 +397,9 @@
         400
       ]
     ],
-    "precoRef": 1040.99,
+    "precoRef": 994.87,
     "precoRefFonte": "TCGplayer/holofoil · ex14-90",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "ex14-90"
   },
   {
@@ -414,9 +414,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782681517266,
-    "precoRef": 72.16,
+    "precoRef": 68.96,
     "precoRefFonte": "TCGplayer/normal · pop3-15",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
     "apiId": "pop3-15"
   },
   {
