@@ -20,9 +20,9 @@
         1250
       ]
     ],
-    "precoRef": 1502.15,
+    "precoRef": 1521.28,
     "precoRefFonte": "TCGplayer/holofoil · ex14-2",
-    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex14-2"
   },
   {
@@ -91,9 +91,9 @@
       "Normal"
     ],
     "id": 1788052594903,
-    "precoRef": 250.79,
+    "precoRef": 259.43,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex13-41",
-    "precoRefAtualizadoEm": "2026-12-01T00:45:17.715Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex13-41"
   },
   {
@@ -127,9 +127,9 @@
       "Normal"
     ],
     "id": 1788052833428,
-    "precoRef": 246.22,
+    "precoRef": 249.35,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex15-31",
-    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex15-31"
   },
   {
@@ -165,9 +165,9 @@
       "Normal"
     ],
     "id": 1788053011293,
-    "precoRef": 189.88,
+    "precoRef": 192.3,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex15-22",
-    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex15-22"
   },
   {
@@ -182,9 +182,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782679820027,
-    "precoRef": 231.31,
+    "precoRef": 234.96,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex15-29",
-    "precoRefAtualizadoEm": "2026-11-16T21:28:24.417Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex15-29"
   },
   {
@@ -216,9 +216,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782679935733,
-    "precoRef": 1021.88,
+    "precoRef": 1034.89,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex11-62",
-    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex11-62"
   },
   {
@@ -298,9 +298,9 @@
         499.5
       ]
     ],
-    "precoRef": 1137,
+    "precoRef": 1151.48,
     "precoRefFonte": "TCGplayer/holofoil · ecard3-H17",
-    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ecard3-H17"
   },
   {
@@ -315,9 +315,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782680937465,
-    "precoRef": 297.43,
+    "precoRef": 287.87,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ecard3-18",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ecard3-18"
   },
   {
@@ -339,9 +339,9 @@
         300
       ]
     ],
-    "precoRef": 710.63,
+    "precoRef": 719.68,
     "precoRefFonte": "TCGplayer/holofoil · ex15-94",
-    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex15-94"
   },
   {
@@ -356,9 +356,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782681091581,
-    "precoRef": 126.15,
+    "precoRef": 127.76,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex15-48",
-    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex15-48"
   },
   {
@@ -397,9 +397,9 @@
         400
       ]
     ],
-    "precoRef": 994.87,
+    "precoRef": 1007.55,
     "precoRefFonte": "TCGplayer/holofoil · ex14-90",
-    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex14-90"
   },
   {
@@ -414,9 +414,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782681517266,
-    "precoRef": 68.96,
+    "precoRef": 69.84,
     "precoRefFonte": "TCGplayer/normal · pop3-15",
-    "precoRefAtualizadoEm": "2026-12-08T01:01:47.492Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "pop3-15"
   },
   {
@@ -431,9 +431,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782681597023,
-    "precoRef": 193.09,
+    "precoRef": 186.89,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex14-38",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex14-38"
   },
   {
@@ -455,9 +455,9 @@
         427.03
       ]
     ],
-    "precoRef": 1114.65,
+    "precoRef": 1165.59,
     "precoRefFonte": "TCGplayer/holofoil · ex4-95",
-    "precoRefAtualizadoEm": "2026-11-09T21:47:59.570Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex4-95"
   },
   {
@@ -472,9 +472,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782681787903,
-    "precoRef": 475.82,
+    "precoRef": 460.53,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex14-27",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex14-27"
   },
   {
@@ -489,9 +489,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782681970839,
-    "precoRef": 141.87,
+    "precoRef": 144.11,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex13-61",
-    "precoRefAtualizadoEm": "2026-11-16T21:28:24.417Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex13-61"
   },
   {
@@ -557,9 +557,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782683385606,
-    "precoRef": 90.71,
+    "precoRef": 87.8,
     "precoRefFonte": "TCGplayer/holofoil · dp7-11",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "dp7-11"
   },
   {
@@ -574,9 +574,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782683437093,
-    "precoRef": 222.06,
+    "precoRef": 214.92,
     "precoRefFonte": "TCGplayer/holofoil · dp7-3",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "dp7-3"
   },
   {
@@ -591,9 +591,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782683543795,
-    "precoRef": 10.47,
+    "precoRef": 10.13,
     "precoRefFonte": "TCGplayer/holofoil · sm6-59",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "sm6-59"
   },
   {
@@ -632,9 +632,9 @@
         1694.63
       ]
     ],
-    "precoRef": 1888.29,
+    "precoRef": 1827.63,
     "precoRefFonte": "TCGplayer/holofoil · sv6-214",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "sv6-214"
   },
   {
@@ -667,9 +667,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782689788313,
-    "precoRef": 22.9,
+    "precoRef": 22.17,
     "precoRefFonte": "TCGplayer/holofoil · sv4-227",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "sv4-227"
   },
   {
@@ -684,9 +684,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782689843054,
-    "precoRef": 4.99,
+    "precoRef": 5.07,
     "precoRefFonte": "TCGplayer/holofoil · sv4-100",
-    "precoRefAtualizadoEm": "2026-11-16T21:28:24.417Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "sv4-100"
   },
   {
@@ -798,9 +798,9 @@
         59.99
       ]
     ],
-    "precoRef": 16,
+    "precoRef": 15.49,
     "precoRefFonte": "TCGplayer/holofoil · swsh5-158",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "swsh5-158"
   },
   {
@@ -1206,9 +1206,9 @@
       "Cosmo Holo"
     ],
     "id": 1782996984847,
-    "precoRef": 229.85,
+    "precoRef": 222.47,
     "precoRefFonte": "TCGplayer/reverseHolofoil · pl3-35",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "pl3-35"
   },
   {
@@ -1290,9 +1290,9 @@
       "Reverse Foil"
     ],
     "id": 1782998126686,
-    "precoRef": 1.37,
+    "precoRef": 1.32,
     "precoRefFonte": "TCGplayer/reverseHolofoil · sv7-81",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "sv7-81"
   },
   {
@@ -1309,9 +1309,9 @@
       "Reverse Foil"
     ],
     "id": 1782998227810,
-    "precoRef": 1.7,
+    "precoRef": 1.73,
     "precoRefFonte": "TCGplayer/reverseHolofoil · sv1-112",
-    "precoRefAtualizadoEm": "2026-11-16T21:28:24.417Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "sv1-112"
   },
   {
@@ -1328,9 +1328,9 @@
       "Reverse Foil"
     ],
     "id": 1782998314616,
-    "precoRef": 1.13,
+    "precoRef": 1.15,
     "precoRefFonte": "TCGplayer/reverseHolofoil · swsh9-78",
-    "precoRefAtualizadoEm": "2026-11-16T21:28:24.417Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "swsh9-78"
   },
   {
@@ -1345,9 +1345,9 @@
     "espera": false,
     "rarities": [],
     "id": 1782998390628,
-    "precoRef": 1.87,
+    "precoRef": 1.9,
     "precoRefFonte": "TCGplayer/reverseHolofoil · swsh4-90",
-    "precoRefAtualizadoEm": "2026-11-16T21:28:24.417Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "swsh4-90"
   },
   {
@@ -1364,9 +1364,9 @@
       "Reverse Foil"
     ],
     "id": 1782998562281,
-    "precoRef": 3.72,
+    "precoRef": 4.15,
     "precoRefFonte": "TCGplayer/reverseHolofoil · sm11-115",
-    "precoRefAtualizadoEm": "2026-10-26T18:01:29.395Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "sm11-115"
   },
   {
@@ -1402,9 +1402,9 @@
       "Reverse Foil"
     ],
     "id": 1782998848389,
-    "precoRef": 3.27,
+    "precoRef": 3.17,
     "precoRefFonte": "TCGplayer/reverseHolofoil · sm10-102",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "sm10-102"
   },
   {
@@ -1421,9 +1421,9 @@
       "Reverse Foil"
     ],
     "id": 1782999036558,
-    "precoRef": 4.7,
+    "precoRef": 4.55,
     "precoRefFonte": "TCGplayer/reverseHolofoil · sm5-66",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "sm5-66"
   },
   {
@@ -1459,9 +1459,9 @@
       "Reverse Foil"
     ],
     "id": 1782999342556,
-    "precoRef": 2.27,
+    "precoRef": 2.53,
     "precoRefFonte": "TCGplayer/reverseHolofoil · xy10-46",
-    "precoRefAtualizadoEm": "2026-10-26T18:01:29.395Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "xy10-46"
   },
   {
@@ -1478,9 +1478,9 @@
       "Reverse Foil"
     ],
     "id": 1782999534781,
-    "precoRef": 38.65,
+    "precoRef": 40.42,
     "precoRefFonte": "TCGplayer/reverseHolofoil · bw11-79",
-    "precoRefAtualizadoEm": "2026-11-09T21:47:59.570Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "bw11-79"
   },
   {
@@ -1516,9 +1516,9 @@
       "Reverse Foil"
     ],
     "id": 1782999695866,
-    "precoRef": 45.92,
+    "precoRef": 48.02,
     "precoRefFonte": "TCGplayer/reverseHolofoil · bw8-76",
-    "precoRefAtualizadoEm": "2026-11-09T21:47:59.570Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "bw8-76"
   },
   {
@@ -1569,9 +1569,9 @@
       "Reverse Foil"
     ],
     "id": 1782999974400,
-    "precoRef": 118.91,
+    "precoRef": 115.09,
     "precoRefFonte": "TCGplayer/reverseHolofoil · hgss2-60",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "hgss2-60"
   },
   {
@@ -1633,9 +1633,9 @@
       "Reverse Foil"
     ],
     "id": 1783000391058,
-    "precoRef": 53.48,
+    "precoRef": 51.76,
     "precoRefFonte": "TCGplayer/reverseHolofoil · dp6-117",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "dp6-117"
   },
   {
@@ -1674,9 +1674,9 @@
         119.99
       ]
     ],
-    "precoRef": 139.25,
+    "precoRef": 134.78,
     "precoRefFonte": "TCGplayer/holofoil · pop6-8",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "pop6-8"
   },
   {
@@ -1712,9 +1712,9 @@
       "Normal"
     ],
     "id": 1788052163300,
-    "precoRef": 83.16,
+    "precoRef": 80.49,
     "precoRefFonte": "TCGplayer/reverseHolofoil · ex15-63",
-    "precoRefAtualizadoEm": "2026-11-23T23:09:52.089Z",
+    "precoRefAtualizadoEm": "2026-12-15T09:15:05.803Z",
     "apiId": "ex15-63"
   }
 ]
